@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-metadataBase: new URL("https://lu-ar.vercel.app"),
+metadataBase: new URL("https://lu-ar.am"),
 
   title: {
     default: "LU & AR Academy | Ծրագրավորման դասընթացներ",
@@ -10,7 +10,7 @@ metadataBase: new URL("https://lu-ar.vercel.app"),
   },
 
   description:
-    "Սովորիր HTML, CSS, JavaScript, React և Next.js Dev & Do Academy-ում։",
+    "Սովորիր HTML, CSS, JavaScript, React և Next.js LU & AR Academy-ում։",
 
   keywords: [
     "ծրագրավորում",
@@ -19,13 +19,13 @@ metadataBase: new URL("https://lu-ar.vercel.app"),
     "JavaScript",
     "React",
     "Next.js",
-    "Dev & Do Academy",
+    "LU & AR Academy",
   ],
 
   openGraph: {
     title: "LU & AR Academy | Ծրագրավորման դասընթացներ",
     description:
-      "Սովորիր ծրագրավորում Dev & Do Academy-ում։",
+      "Սովորիր ծրագրավորում LU & AR Academy-ում։",
     siteName: "LU & AR Academy",
     locale: "hy_AM",
     type: "website",
@@ -42,7 +42,7 @@ metadataBase: new URL("https://lu-ar.vercel.app"),
   twitter: {
     card: "summary_large_image",
     title: "LU & AR Academy",
-    description: "Սովորիր ծրագրավորում Dev & Do Academy-ում։",
+    description: "Սովորիր ծրագրավորում LU & AR Academy-ում։",
     images: ["/opengraph-image.png"],
   },
 
